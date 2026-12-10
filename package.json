@@ -52,12 +52,12 @@
 		"m2ir:refresh": "bun scripts/m2ir.ts refresh"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.8",
+		"@biomejs/biome": "^2.6.10",
 		"@tikoci/quickchr": "0.6.0",
 		"@types/bun": "1.4.4",
 		"@types/node": "^22",
-		"cspell": "^10.5.1",
-		"markdownlint-cli2": "^0.24.1",
+		"cspell": "^10.7.0",
+		"markdownlint-cli2": "^0.24.2",
 		"typescript": "^7.0.2"
 	}
 }
